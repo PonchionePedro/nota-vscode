@@ -1,6 +1,6 @@
 {
   "name": "nota-vscode",
-  "displayName": "Nota VSCode extention.",
+  "displayName": "Nota VSCode extension.",
   "description": "Syntax highlighting for .nota files.",
   "version": "1.0.1",
   "icon": "images/icon.png",
@@ -22,7 +22,11 @@
         "id": "nota",
         "aliases": ["Nota", "nota"],
         "extensions": [".nota"],
-        "configuration": "./language-configuration.json"
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./images/icon.png",
+          "dark": "./images/icon.png"
+        }
       }
     ],
     "grammars": [

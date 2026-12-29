@@ -1,5 +1,5 @@
 # Nota-vscode
-**Nota-vscode** adds syntax highlighting for **Nota** files.
+**Nota-vscode** adds syntax highlighting to **Nota** files.
 
 ## Example
 
