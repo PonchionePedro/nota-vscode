@@ -1,5 +1,5 @@
 {
-  "name": "nota-vscode",
+  "name": "nota-format-vscode",
   "displayName": "Nota VSCode extension.",
   "description": "Syntax highlighting for .nota files.",
   "version": "1.0.1",
