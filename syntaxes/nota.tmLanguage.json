@@ -1,0 +1,79 @@
+{
+  "name": "Nota",
+  "scopeName": "source.nota",
+  "patterns": [
+    { "include": "#separator" },
+    { "include": "#header" },
+    { "include": "#field" },
+    { "include": "#strings" },
+    { "include": "#numbers" },
+    { "include": "#booleans" }
+  ],
+  "repository": {
+    "separator": {
+      "patterns": [
+        {
+          "name": "comment.line.separator.nota",
+          "match": "^={3,}\\s*$"
+        }
+      ]
+    },
+    "header": {
+      "patterns": [
+        {
+          "match": "^\\s*(nota)\\s+([a-zA-Z0-9_-]+)(?:\\s+(\\d+(?:\\.\\d+)*(?:-[a-zA-Z0-9.-]+)?))?\\s*$",
+          "captures": {
+            "1": { "name": "storage.modifier.nota" },
+            "2": { "name": "entity.name.function.nota" },
+            "3": { "name": "constant.numeric.version.nota" }
+          }
+        }
+      ]
+    },
+    "field": {
+      "patterns": [
+        {
+          "match": "^\\s*(\\*)\\s+([a-zA-Z_][a-zA-Z0-9_]*)\\s*\\(([^)]+)\\)",
+          "captures": {
+            "1": { "name": "storage.modifier.nota"},
+            "2": { "name": "variable.other.property.nota" },
+            "3": { "name": "support.type.nota" }
+          }
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.nota",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.nota",
+              "match": "\\\\."
+            }
+          ]
+        }
+      ]
+    },
+  "numbers": {
+        "patterns": [
+          {
+            "name": "constant.numeric.nota",
+            "match": "(?<![\\w.])[+-]?\\b\\d+(?:\\.\\d+)?(?:[eE][+-]?\\d+)?\\b(?!\\.)"
+          }
+        ]
+    },
+  "booleans": {
+        "patterns": [
+          {
+            "name": "constant.language.boolean.nota",
+            "match": "\\b(true|false)\\b"
+          }
+        ]
+      }
+  }
+}
+
+

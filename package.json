@@ -1,0 +1,36 @@
+{
+  "name": "nota-vscode",
+  "displayName": "Nota VSCode extention.",
+  "description": "Syntax highlighting for .nota files.",
+  "version": "1.0.1",
+  "icon": "images/icon.png",
+  "publisher": "PonchionePedro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PonchionePedro/nota-vscode.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "nota",
+        "aliases": ["Nota", "nota"],
+        "extensions": [".nota"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "nota",
+        "scopeName": "source.nota",
+        "path": "./syntaxes/nota.tmLanguage.json"
+      }
+    ]
+  }
+}
